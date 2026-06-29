@@ -29,7 +29,7 @@ __global__ void EvenSort(float* listA, int listLength) {
     }
 }
 
-void SortOnGpu(float* list, int listLength) {
+void OddEvenSortOnGpu(float* list, int listLength) {
     float* listG =  nullptr;
     cudaMallocManaged(&listG, listLength*sizeof(float));
 

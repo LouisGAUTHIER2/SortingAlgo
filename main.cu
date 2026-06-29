@@ -37,7 +37,7 @@ int main(int, char**)
     
     // ensuite on va la trier
     clock_t startTime = clock();
-    SortOnGpu(basicList, basicListLength);
+    OddEvenSortOnGpu(basicList, basicListLength);
     clock_t endTime = clock();
 
     // on affiche le résultat

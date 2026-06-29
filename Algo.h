@@ -3,6 +3,6 @@
 
 __global__ void OddSort(float* listA, int listLength);
 __global__ void EvenSort(float* listA, int listLength);
-void SortOnGpu(float* list, int listLength);
+void OddEvenSortOnGpu(float* list, int listLength);
 
 #endif
